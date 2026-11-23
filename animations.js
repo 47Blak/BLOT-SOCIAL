@@ -355,6 +355,31 @@
     });
   }
 
+  /* ---- Theme switch timing: when the toggle is tapped, the page's own
+     light/dark colors fade into each other over THEME_SWITCH_MS instead
+     of snapping instantly. Only the timing is touched — the colors are
+     exactly the site's normal light and dark ones. Change the number
+     below to make the fade faster or slower. Skipped (instant) for people
+     whose device is set to reduce motion. --------------------------------- */
+  var THEME_SWITCH_MS = 800;
+  var themeSwitchTimer = null;
+
+  function smoothThemeSwitch(applyTheme) {
+    var root = document.documentElement;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduce) {
+      // The class must be on in the same moment the theme flips, so the
+      // browser fades the change instead of applying it instantly.
+      root.style.setProperty('--bs-theme-ms', THEME_SWITCH_MS + 'ms');
+      root.classList.add('bs-theme-switching');
+    }
+    applyTheme();
+    clearTimeout(themeSwitchTimer);
+    themeSwitchTimer = setTimeout(function () {
+      root.classList.remove('bs-theme-switching');
+    }, THEME_SWITCH_MS + 100);
+  }
+
   /* ---- Dark mode toggle: floating, fixed in place regardless of scroll,
      both mobile and desktop. Auto-follows the phone/OS color-scheme
      setting until the person manually toggles it, at which point that
@@ -502,8 +527,10 @@
         e.stopPropagation();
         if (drag.wasDragged()) return; // just repositioned, not a theme toggle
         var next = !isDarkNow();
-        setStored(next ? 'dark' : 'light');
-        paint(next);
+        smoothThemeSwitch(function () {
+          setStored(next ? 'dark' : 'light');
+          paint(next);
+        });
       });
     }
 

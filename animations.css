@@ -1083,6 +1083,20 @@ html[data-theme="dark"] .bs-article-close {
   }
 }
 
+/* ---- Theme switch timing (see smoothThemeSwitch in animations.js): while
+   the class is on, color-type properties fade over --bs-theme-ms instead
+   of changing instantly. No colors are added or changed here — only how
+   long the existing light/dark colors take to blend. -------------------- */
+html.bs-theme-switching,
+html.bs-theme-switching *,
+html.bs-theme-switching *::before,
+html.bs-theme-switching *::after {
+  transition-property: background-color, color, border-color, fill, stroke, box-shadow, outline-color !important;
+  transition-duration: var(--bs-theme-ms, 800ms) !important;
+  transition-timing-function: ease-in-out !important;
+  transition-delay: 0s !important;
+}
+
 /* Bootstrap component color alignment, only for components we introduce */
 .btn-brand {
   background-color: var(--accent, #fb6c05);
