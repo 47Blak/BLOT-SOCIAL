@@ -1,5 +1,251 @@
 const ARTICLES = [
   {
+    "slug": "atiku-abubakar-and-seyi-makinde-criticize-tinubu-over-2026-budget-figures",
+    "category": "News",
+    "headline": "Atiku Abubakar and Seyi Makinde Criticize Tinubu Over 2026 Budget Figures",
+    "dek": "Opposition figures question a 10.78 trillion naira oil revenue shortfall and a retained 31.4 trillion naira fiscal deficit.",
+    "author": "亗BLAK",
+    "date": "Nov 26",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8tJ1ORcLbxK23RgtedlX76U6mD8l7LAvry_dblj_FCGSXjemYqRmW1HXp&s=10",
+    "body": [
+      "Former Vice President Atiku Abubakar and Oyo State Governor Seyi Makinde have mounted sharp criticism against President Bola Tinubu over key fiscal projections, borrowing plans, and revenue shortfalls tied to the 2026 national budget framework.",
+      "Atiku Abubakar, speaking as the presidential candidate of the African Democratic Congress, demanded a clear public explanation regarding a reported 10.78 trillion naira shortfall from projected oil revenue during the first half of the 2026 fiscal year.",
+      "The former vice president argued that citizens bearing higher fuel costs deserve full transparency over why expected petroleum receipts fell well below official projections during the opening six months of the fiscal year.",
+      "He pledged an economic agenda centered on accountable oil earnings and targeted cost relief for households, farmers, transporters, and businesses rather than asking Nigerians to absorb heavy price pressures without clear returns.",
+      "Separately, the Makinde Daura Presidential Campaign Organisation challenged the presidency to explain why a proposed 3.14 trillion naira reduction in 2026 budget expenditure did not lower the 31.4 trillion naira fiscal deficit.",
+      "The campaign group also questioned why the administration's 29.2 trillion naira borrowing plan remained unchanged despite trimming overall expenditure projections, warning that heavy debt commitments carry serious macroeconomic risks.",
+      "Supporters of the campaign emphasized that prudent fiscal discipline, productive investment, and job creation are vital to strengthening infrastructure and lifting living standards for families across Nigeria.",
+      "As of Thursday morning, neither of the campaign statements was accompanied by a fresh official response from the Federal Government addressing the specific figures raised by both opposition camps.",
+      "With political alignments sharpening ahead of the 2027 general elections, fiscal credibility, borrowing levels, and oil revenue accounting have become central battlegrounds in national political debate."
+    ],
+    "tags": [
+      "News",
+      "Politics"
+    ],
+    "desk": true
+  },
+  {
+    "slug": "sporting-cp-and-manchester-united-play-out-two-two-champions-league-draw",
+    "category": "Sports",
+    "headline": "Sporting CP and Manchester United Play Out Two Two Champions League Draw",
+    "dek": "Mauricio Pochettino was denied a first European victory with Manchester United after costly goalkeeping errors in Lisbon.",
+    "author": "亗BLAK",
+    "date": "Nov 26",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuG4n3i8bmykb3wzTOnmPVhGlKWPyTZz3hbhaDRiLGTwU8XB0800K9lEY&s=10",
+    "body": [
+      "Manchester United were held to a dramatic two two draw away at Sporting CP in the UEFA Champions League on Wednesday night, denying head coach Mauricio Pochettino his first continental victory in charge of the English club.",
+      "The match unfolded in front of a raucous Lisbon crowd against a Sporting side led by Paulo Fonseca in only his third game at the helm after being brought in from Lyon following a compensation arrangement.",
+      "United came out looking far sharper after the interval as Lisandro Martinez drove forward and won a penalty following a foul by Eduardo Quaresma, which captain Bruno Fernandes converted cleanly to hand Pochettino his first goal.",
+      "Fernandes added a second goal shortly afterward when a speculative left footed effort from outside the penalty area took an unexpected bounce off a pitch divot that the United captain had accidentally created moments earlier.",
+      "With momentum seemingly swinging toward the visitors, Pochettino introduced fresh legs from the bench in the sixty fifth minute, bringing on Patrick Dorgu and Diogo Dalot while shifting Bryan Mbeumo into a central attacking role.",
+      "Amad Diallo was forced off with an injury in the seventy seventh minute and replaced by Shea Lacey, setting the stage for a tense closing stretch in which United struggled to manage late pressure from the hosts.",
+      "Goalkeeper Senne Lammens became the central talking point after costly mistakes allowed Sporting back into the contest, turning what looked like a controlled away performance into a frustrating two two stalemate for the travelling support.",
+      "Post match discussions quickly centered on Pochettino's reaction to the errors by Lammens and the defensive vulnerability shown during the closing minutes despite periods of crisp attacking play and growing belief among the travelling supporters.",
+      "For Pochettino and his squad, the draw serves as an early reminder of the fine margins in European competition as they look to build consistency and resilience across both domestic league fixtures and demanding continental nights."
+    ],
+    "tags": [
+      "Sports",
+      "Trending"
+    ]
+  },
+  {
+    "slug": "grand-theft-auto-six-trends-as-players-explore-vice-city-and-lucia",
+    "category": "Technology",
+    "headline": "Grand Theft Auto Six Trends as Players Explore Vice City and Lucia",
+    "dek": "Rockstar Games' blockbuster title continues to drive heavy online discussion around Jason, Lucia, Vice City, and post launch gameplay.",
+    "author": "亗BLAK",
+    "date": "Nov 26",
+    "image": "https://resizer.ladbiblegroup.com/unsafe/rs:fit:1200:0:0:0/g:sm/q:70/aHR0cHM6Ly9ldS1pbWFnZXMuY29udGVudHN0YWNrLmNvbS92My9hc3NldHMvYmx0YmMxODc2MTUyZmNkOWYwNy9ibHRlNGJjZjk0NzJjM2MyMzlkLzY1MDE5ZTA4MjVhZmI2YTg5YWUxMGE5OS9nYXQ3LnBuZw.webp",
+    "body": [
+      "Grand Theft Auto Six has been trending widely across social media as players and gaming fans dissect storyline details, character moments, and gameplay clips centered on protagonists Lucia and Jason.",
+      "Developed and published by Rockstar Games, the long awaited open world release arrived on November 19, 2026, for PlayStation 5 and Xbox Series X and S following a massive marketing buildup.",
+      "Earlier promotional trailers had already fueled intense anticipation by showcasing Vice City and the wider state of Leonida, alongside glimpses of Lucia's backstory, prison scenes, and her partnership with Jason.",
+      "Rockstar also drew widespread attention ahead of launch by confirming that trailer footage was captured on standard PlayStation 5 hardware and unveiling an original soundtrack featuring Justice and collaborators.",
+      "Since release, online timelines have been filled with clips, mission discussions, open world discoveries, and fan reactions to how the narrative and Vice City setting play out in hand.",
+      "Gaming communities have also debated details around editions, pricing, online mode plans, and the likelihood of a eventual PC release in the future.",
+      "Industry observers have long viewed the title as a landmark entertainment launch capable of dominating global gaming conversation and driving strong console engagement.",
+      "In Nigeria and other active gaming markets, players have been sharing viral moments and comparing experiences across social platforms in the days since launch.",
+      "With huge player engagement and nonstop online chatter, Grand Theft Auto Six remains one of the biggest pop culture talking points across gaming feeds."
+    ],
+    "tags": [
+      "Technology",
+      "Trending"
+    ]
+  },
+  {
+    "slug": "nscdc-trains-personnel-and-journalists-in-ai-and-drone-reporting",
+    "category": "News",
+    "headline": "NSCDC Trains Personnel and Journalists in AI and Drone Reporting",
+    "dek": "A joint training initiative in Lagos equips public relations officers and reporters with skills in artificial intelligence, drones, and modern media.",
+    "author": "亗BLAK",
+    "date": "Nov 26",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_3jY8oghiv8PZTzR_XUcv4B8U56bxT0wdhHVwhOTiOzItrUy2ak78Lkk&s=10",
+    "body": [
+      "The Nigeria Security and Civil Defence Corps has partnered with SOL Media Bridge to train public relations officers and journalists in Lagos on artificial intelligence, drone technology, and modern media reporting.",
+      "The training initiative reflects a growing push within security agencies and newsrooms to adapt communication practices to fast changing digital tools and visual storytelling formats.",
+      "Organizers noted that equipping officers and reporters with practical skills in artificial intelligence and drone operations supports safer aerial information gathering and more accurate public communication.",
+      "Participants were also exposed to workflows focused on verifying information, improving media responsiveness, and managing public engagement across digital channels.",
+      "Security agencies increasingly face rapid information flows and misinformation online, making structured collaboration between public affairs officers and journalists more important during emergencies and operations.",
+      "For journalists covering security and civil protection beats, familiarity with drone use and digital verification tools helps strengthen reporting accuracy while respecting operational safety rules.",
+      "The Lagos session builds on broader institutional efforts across public sector and development bodies to integrate technology skills into media and communications teams.",
+      "Training facilitators emphasized responsible use of emerging technologies so digital tools enhance credibility and public trust rather than creating confusion.",
+      "As digital platforms reshape how news and official updates are produced and shared, initiatives like this aim to bridge technical skills and professional reporting standards."
+    ],
+    "tags": [
+      "News",
+      "Technology"
+    ]
+  },
+  {
+    "slug": "huriwa-urges-attorney-general-to-drop-appeal-over-slain-miners-award",
+    "category": "News",
+    "headline": "HURIWA Urges Attorney General to Drop Appeal Over Slain Miners Award",
+    "dek": "Rights advocates call on federal authorities to withdraw an appeal challenging a 420 million pound compensation ruling for families.",
+    "author": "亗BLAK",
+    "date": "Nov 26",
+    "image": "https://cdn.guardian.ng/wp-content/uploads/2026/03/HURIWAs-National-Coordinator-Emmanuel-Onwubiko.webp",
+    "body": [
+      "The Human Rights Writers Association of Nigeria has urged the Attorney General of the Federation to withdraw the federal appeal against a 420 million pound compensation judgment awarded over the killing of coal miners in Enugu.",
+      "The historic ruling stemmed from the deadly colonial era shooting in Enugu in which twenty one miners lost their lives and fifty one others suffered injuries during labour protests.",
+      "An Enugu State High Court had previously ruled in favor of the victims' families and dependants, awarding twenty million pounds for each of the twenty one miners killed in the tragedy.",
+      "Legal counsel representing the families, Senior Advocate of Nigeria Yemi Akinseye George, noted that the British government had not challenged the ruling or secured a stay of execution.",
+      "Critics of the appeal questioned why federal legal authorities were contesting a judgment intended to advance redress and accountability for Nigerian victims and their descendants decades after the events.",
+      "Under the court's reasoning, federal authorities carry constitutional responsibilities to pursue justice and diplomatic engagement on behalf of citizens affected by historical grievances.",
+      "Advocates and historians have long viewed the Enugu miners' tragedy as a defining moment in Nigeria's labour history and anti colonial struggle ahead of independence in 1960.",
+      "HURIWA maintained that dropping the appeal would align federal actions with public expectations and allow affected families to pursue enforcement and official recognition without further domestic legal hurdles.",
+      "The call adds pressure on the justice ministry as families and civil society groups continue pressing for full implementation of the court's compensation and apology directives."
+    ],
+    "tags": [
+      "News",
+      "Politics"
+    ],
+    "desk": true
+  },
+  {
+    "slug": "exchange-rate-arbitrage-tests-central-bank-grip-on-the-naira",
+    "category": "Business",
+    "headline": "Exchange Rate Arbitrage Tests Central Bank Grip on the Naira",
+    "dek": "Spikes in trading volumes, speculative pressure, and rate gaps put central bank currency management under close scrutiny.",
+    "author": "亗BLAK",
+    "date": "Nov 26",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdqXpURGJlAIV7w4-mJ9T0c9moO1vWwDnzzZ3kwOjnlw&s=10",
+    "body": [
+      "Rapid swings in currency trading and widening market gaps have placed the Central Bank of Nigeria under close scrutiny as arbitrage pressures test its ability to keep the naira steady.",
+      "Market reports noted a sharp jump in daily foreign exchange transaction volumes in November alongside wider pricing spreads that have raised questions about short term market efficiency.",
+      "Analysts point to a familiar combination of speculative trading, arbitrage opportunities, and demand shocks as factors capable of eroding currency stability if left unchecked.",
+      "Despite recent fluctuations, the naira still holds a modest year to date gain from its early January trading level, hovering near 1,390 naira per dollar in recent sessions.",
+      "Economists note that lower interest rates and political uncertainty ahead of the election cycle add extra pressure on monetary policy tools and market sentiment.",
+      "To help calm volatility and curb cash market pressures, the Central Bank approved weekly cash sales of up to one million dollars to licensed Bureau De Change operators through banks.",
+      "Foreign exchange operators and economists said the cash window intervention could help ease short term liquidity strains and prevent sharp slides in retail currency rates.",
+      "At the same time, central bank officials have pointed to foreign reserves around 55 billion dollars as a buffer supporting ongoing stability efforts.",
+      "Market watchers say sustaining confidence will depend on consistent liquidity supply, transparent pricing, and disciplined fiscal coordination as year end demand approaches."
+    ],
+    "tags": [
+      "News",
+      "Business"
+    ],
+    "desk": true
+  },
+  {
+    "slug": "apc-group-reports-158-trillion-naira-shared-after-subsidy-removal",
+    "category": "Business",
+    "headline": "APC Group Reports 15.8 Trillion Naira Shared After Subsidy Removal",
+    "dek": "A party group highlights federal, state, and local allocations following the May 2023 removal of petrol subsidies during a bulletin launch.",
+    "author": "亗BLAK",
+    "date": "Nov 26",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAjZ0JTZn2NrDtmN55yL9sgF45uKnHh0kZ2yVz_YQl3rAc-jZQW41hxD0&s=10",
+    "body": [
+      "A pro ruling party group, APC 360, has reported that the Federal Government, state governments, and local councils collectively shared roughly 15.8 trillion naira linked to the removal of petrol subsidies.",
+      "The figures were presented in Abuja during the unveiling of the group's Renewed Hope Bulletin, which reviewed economic reforms and public spending since May 2023.",
+      "According to the breakdown shared at the event, the Federal Government received about 5.43 trillion naira while states and local governments together received roughly 10.4 trillion naira.",
+      "Petrol subsidies were ended on May 29, 2023, when President Bola Tinubu announced during his inauguration that funds previously spent subsidizing fuel would be redirected toward infrastructure and development.",
+      "Speaking at the launch, APC 360 National Secretary Dr Christopher Enoch said higher allocations helped states pay workers' salaries, clear pensions, settle gratuities, and fund local projects.",
+      "Proponents of the policy argue that freeing up fiscal resources strengthens subnational finances and supports broader public service delivery across states and local councils.",
+      "However, the economic impact of subsidy removal remains fiercely debated across Nigeria, with critics and opposition leaders pointing to higher transport and living costs for households.",
+      "Opposition figures have also questioned oil revenue shortfalls and borrowing levels, arguing that citizens have not felt enough relief despite major policy shifts.",
+      "The bulletin launch reflects ongoing efforts by ruling party supporters to defend reform outcomes as public scrutiny over living costs and fiscal management continues."
+    ],
+    "tags": [
+      "News",
+      "Business"
+    ],
+    "desk": true
+  },
+  {
+    "slug": "lagos-island-traders-await-demolition-of-burnt-high-rise-building",
+    "category": "News",
+    "headline": "Lagos Island Traders Await Demolition of Burnt High Rise Building",
+    "dek": "Emergency officials report steady progress and zero injuries as demolition continues at the fire damaged Great Nigeria Insurance House.",
+    "author": "亗BLAK",
+    "date": "Nov 26",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpva-vqCmOWNtAQLzZZTurna86n2LXMlZjL2nL-UNMdRsEs_UgsWjBzzNi&s=10",
+    "body": [
+      "Traders and business owners around Martins Street on Lagos Island continue to watch closely as emergency crews press ahead with demolishing the fire damaged Great Nigeria Insurance House.",
+      "The Lagos State Emergency Management Agency confirmed that no injuries have been recorded since the controlled demolition exercise began on October 15, 2026.",
+      "Speaking at the site, LASEMA Permanent Secretary Dr Olufemi Damilola Oke Osanyintolu estimated that the operation is about sixty percent complete following the installation of a stationary crane.",
+      "He explained that setting up the stationary crane was one of the most delicate and challenging stages of the project, bringing crews closer to the next phases of dismantling the structure.",
+      "Officials noted that five floors had been brought down so far on a building deemed structurally unstable, requiring careful engineering execution to protect neighboring properties and passersby.",
+      "LASEMA also dismissed circulating rumors that a worker had fallen from the building during the operation, urging residents to rely on verified official government updates instead of unconfirmed reports.",
+      "Emphasizing safety over speed, the agency head stressed that crews are working methodically to bring the hazardous site down to ground level without harming anyone.",
+      "For nearby traders whose livelihoods depend on busy commercial activity in central Lagos Island, prolonged disruption has remained a major concern while safety perimeters stay in place.",
+      "Emergency authorities maintained that strict site controls will continue until the unstable high rise is safely cleared and surrounding streets can return to normal operations."
+    ],
+    "tags": [
+      "News"
+    ],
+    "desk": true
+  },
+  {
+    "slug": "jose-mourinho-praises-jude-bellingham-after-real-madrid-thrash-psv-eindhoven",
+    "category": "Sports",
+    "headline": "Jose Mourinho Praises Jude Bellingham After Real Madrid Thrash PSV Eindhoven",
+    "dek": "Real Madrid overturned a halftime deficit to defeat PSV 5-1 as Mourinho called Bellingham the best midfielder in the world.",
+    "author": "亗BLAK",
+    "date": "Nov 26",
+    "image": "https://platform.managingmadrid.com/wp-content/uploads/sites/103/2026/11/gettyimages-2306210253.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "body": [
+      "Jose Mourinho hailed Jude Bellingham as the best midfielder in the world after Real Madrid came from behind to defeat PSV Eindhoven five one in a dominant Champions League display at the Santiago Bernabeu.",
+      "Real Madrid trailed at halftime before surging back after the break, with Bellingham's introduction and individual quality helping transform the rhythm and urgency of the hosts' attacking play.",
+      "Speaking after the match, Mourinho rejected Bellingham's kind suggestion that the coach deserved credit for his recent form, insisting that the England international and his teammates drive their own high standards.",
+      "Mourinho described Bellingham as an extraordinary talent equipped with physicality, technical skill, tactical intelligence, and relentless ambition, noting that he can operate effectively in multiple midfield roles.",
+      "The coach also criticized Bellingham's omission from the top ten of the Ballon d'Or rankings, calling the snub outrageous given the midfielder's influence and daily work ethic on the training ground.",
+      "Mourinho highlighted Bellingham's leadership qualities, noting that even when results or moments do not go his way, his competitive drive pushes the entire team to lift its intensity.",
+      "Bellingham himself spoke warmly about enjoying his football in Madrid and credited his teammates and coaching staff for helping him find his groove, including a memorable solo strike during the comeback.",
+      "The midfielder also admitted with a smile that Mourinho got a little angry during the halftime team talk, an intervention that clearly sparked a decisive response once play resumed.",
+      "With the emphatic five one victory secured in Europe, Real Madrid now turn their attention toward domestic action against Alaves as they seek to carry momentum forward."
+    ],
+    "tags": [
+      "Sports",
+      "Trending",
+      "Entertainment"
+    ],
+    "desk": true
+  },
+  {
+    "slug": "police-chief-and-justice-ariwoola-warn-against-2027-election-violence",
+    "category": "News",
+    "headline": "Police Chief and Justice Ariwoola Warn Against 2027 Election Violence",
+    "dek": "Security and elder statesman voices caution against political thuggery and attacks on rallies as preparations build toward 2027.",
+    "author": "亗BLAK",
+    "date": "Nov 26",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy3N1f-8PukRUG8N7FgDL7uMCmty4ZVkxrsJG2vr_opfhjBK5fmQFbQsY9&s=10",
+    "body": [
+      "The Inspector General of Police and former Chief Justice of Nigeria Olukayode Ariwoola have raised fresh alarms over rising political violence, warning against acts that could threaten the credibility of the 2027 polls.",
+      "The Inspector General of Police reaffirmed that security operatives will remain neutral and protect citizens rather than partisan interests, stressing that no influential figure stands above the law.",
+      "Speaking in Abuja, Ariwoola, who chairs the Council of the Wise of the Savannah Centre for Diplomacy, Democracy and Development, expressed concern over attacks on political convoys, rallies, and gatherings across several states.",
+      "He urged security agencies to deploy adequate personnel to campaign venues, arrest and prosecute offenders promptly, and confiscate dangerous weapons used to intimidate voters or rival supporters.",
+      "Ariwoola also called on political parties to discipline erring members and urged the Independent National Electoral Commission to apply electoral rules fairly and impartially.",
+      "Warning against a repeat of post election bloodshed such as the unrest seen after the 2011 polls, he stressed that elections must be decided peacefully at the ballot box rather than through street intimidation.",
+      "Recent reports of deadly political clashes and attacks during campaign movements have heightened anxiety among observers concerned about early friction in the electoral cycle.",
+      "President Bola Tinubu has likewise condemned political violence and instructed security forces to act firmly against anyone disrupting public order during political activities.",
+      "Together, these warnings underscore growing institutional urgency to curb thuggery and safeguard peaceful political participation ahead of the 2027 general elections."
+    ],
+    "tags": [
+      "News",
+      "Politics"
+    ]
+  },
+  {
     "slug": "president-tinubu-condemns-political-violence-and-orders-security-crackdown-ahead-of-2027",
     "category": "News",
     "headline": "President Tinubu Condemns Political Violence and Orders Security Crackdown Ahead of 2027",
