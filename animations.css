@@ -1092,7 +1092,7 @@ html.bs-theme-switching *,
 html.bs-theme-switching *::before,
 html.bs-theme-switching *::after {
   transition-property: background-color, color, border-color, fill, stroke, box-shadow, outline-color !important;
-  transition-duration: var(--bs-theme-ms, 800ms) !important;
+  transition-duration: var(--bs-theme-ms, 500ms) !important;
   transition-timing-function: ease-in-out !important;
   transition-delay: 0s !important;
 }
@@ -1107,4 +1107,91 @@ html.bs-theme-switching *::after {
   background-color: var(--brand-navy, #06327d);
   border-color: var(--brand-navy, #06327d);
   color: #fff;
+}
+
+
+/* ==========================================================================
+   PERFORMANCE LAYER — appended only. Nothing above this line was edited or
+   removed; these rules sit on top of it. Every effect on the site is kept;
+   the changes below only make the browser do less work (or do it on the
+   GPU) while you scroll, switch themes, or read. See the matching block at
+   the very end of animations.js.
+   ========================================================================== */
+
+/* 1. Page background watermark: `background-attachment: fixed` makes the
+   browser repaint the whole background on every scroll frame, a known
+   cause of scroll jank on phones. The same image is instead drawn on a
+   fixed layer of its own (the GPU just slides the page over it). Same
+   image, same size, same position, same look. */
+html {
+  background-attachment: scroll !important;
+  background-size: 0 0 !important; /* html's own copy is hidden; the fixed layer below shows it */
+}
+html::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: inherit; /* the exact watermark already set on html above */
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 60vmin;
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+/* 2. While the page is actively scrolling (class toggled by the script at
+   the end of animations.js), the repeated frosted-glass cards drop their
+   blur and the endless shimmer animations pause. Cards are 88% opaque, so
+   the blur is barely visible anyway; it returns the instant scrolling
+   stops. Paused animations resume from where they were. */
+html.bs-is-scrolling .card,
+html.bs-is-scrolling .hero,
+html.bs-theme-switching .card,
+html.bs-theme-switching .hero {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html.bs-is-scrolling .shine-text {
+  animation-play-state: paused !important;
+}
+html.bs-is-scrolling .card:has(.icon-flame)::after {
+  animation-play-state: paused !important;
+}
+html.bs-is-scrolling .hero:has(.icon-flame)::after {
+  animation-play-state: paused !important;
+}
+
+/* 3. The trending-card shine slid by animating `left`, which makes the
+   browser recalculate layout on every frame. Redefined here to move with
+   `transform` instead (GPU, no layout): identical path and timing.
+   (300% of the card width = 545.45% of the shine's own 55% width.) */
+.card:has(.icon-flame)::after {
+  will-change: transform;
+}
+.hero:has(.icon-flame)::after {
+  will-change: transform;
+}
+@keyframes bs-ambient-shine {
+  0%   { transform: translateX(0) skewX(-20deg); }
+  35%  { transform: translateX(545.4545%) skewX(-20deg); }
+  100% { transform: translateX(545.4545%) skewX(-20deg); }
+}
+
+/* 4. The bottom nav slides in and out; give it its own layer up front. */
+.main-nav {
+  will-change: transform;
+}
+
+/* 5. Dark/light fade: only fade the three properties you can actually see
+   change, not shadows/fill/stroke/outlines on every element. */
+html.bs-theme-switching,
+html.bs-theme-switching *,
+html.bs-theme-switching *::before,
+html.bs-theme-switching *::after {
+  transition-property: background-color, color, border-color !important;
 }

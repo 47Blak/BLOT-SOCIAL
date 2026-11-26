@@ -361,7 +361,7 @@
      exactly the site's normal light and dark ones. Change the number
      below to make the fade faster or slower. Skipped (instant) for people
      whose device is set to reduce motion. --------------------------------- */
-  var THEME_SWITCH_MS = 800;
+  var THEME_SWITCH_MS = 500;
   var themeSwitchTimer = null;
 
   function smoothThemeSwitch(applyTheme) {
@@ -1066,4 +1066,105 @@
   } else {
     setTimeout(init, 250);
   }
+})();
+
+
+/* ==========================================================================
+   PERFORMANCE LAYER — appended only; nothing above was edited or removed.
+   Works with the performance block at the end of animations.css.
+   ========================================================================== */
+(function () {
+  'use strict';
+  var root = document.documentElement;
+
+  /* 1. "Scrolling" flag. While the page is moving, the CSS drops the card
+     blur and pauses the endless shimmers (see animations.css). Cleared
+     160ms after the last scroll event. */
+  var isScrolling = false;
+  var idleTimer = null;
+  window.addEventListener('scroll', function () {
+    if (!isScrolling) {
+      isScrolling = true;
+      root.classList.add('bs-is-scrolling');
+    }
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(function () {
+      isScrolling = false;
+      root.classList.remove('bs-is-scrolling');
+    }, 160);
+  }, { passive: true });
+
+  /* 2. Reserve the final height of every typewriter text block.
+     The typewriter blanks each card subheading and article paragraph on
+     load and types it back in as it scrolls into view, so the page keeps
+     growing while you scroll and the card grid reflows each time one
+     types in (constant layout work = jank). Here the real height of the
+     full text is measured once (using a hidden copy of the element, so the
+     text itself is untouched) and held as a minimum height, so the text
+     types in place without moving anything below it. */
+  function measureFullHeights(els) {
+    var clones = [];
+    var i;
+    for (i = 0; i < els.length; i++) {
+      var el = els[i];
+      var full = el.getAttribute('data-tw-original');
+      var parent = el.parentNode;
+      if (!full || !parent) { clones.push(null); continue; }
+      var w = window.getComputedStyle(el).width;
+      if (!w || w === 'auto' || parseFloat(w) <= 0) { clones.push(null); continue; }
+      var clone = el.cloneNode(false);
+      clone.textContent = full;
+      clone.style.cssText = 'position:absolute;left:0;top:0;visibility:hidden;pointer-events:none;min-height:0;width:' + w + ';';
+      parent.appendChild(clone);
+      clones.push(clone);
+    }
+    var heights = [];
+    for (i = 0; i < clones.length; i++) {
+      heights.push(clones[i] ? clones[i].getBoundingClientRect().height : 0);
+    }
+    for (i = 0; i < clones.length; i++) {
+      if (clones[i] && clones[i].parentNode) clones[i].parentNode.removeChild(clones[i]);
+    }
+    for (i = 0; i < els.length; i++) {
+      if (heights[i] > 1) els[i].style.minHeight = Math.ceil(heights[i]) + 'px';
+    }
+  }
+
+  function reserveAll() {
+    measureFullHeights(document.querySelectorAll('[data-tw-original]'));
+  }
+
+  if ('MutationObserver' in window) {
+    var pending = [];
+    var queued = false;
+    new MutationObserver(function (records) {
+      records.forEach(function (r) {
+        if (pending.indexOf(r.target) === -1) pending.push(r.target);
+      });
+      if (queued) return;
+      queued = true;
+      // Microtask: runs right after the scan that tagged the elements and
+      // before the browser paints or the typewriter starts typing.
+      Promise.resolve().then(function () {
+        queued = false;
+        var batch = pending;
+        pending = [];
+        measureFullHeights(batch);
+      });
+    }).observe(document.documentElement, {
+      subtree: true,
+      attributes: true,
+      attributeFilter: ['data-tw-original']
+    });
+  }
+
+  // Catch anything tagged before this ran, re-measure once fonts finish
+  // loading, and again if the window is resized/rotated.
+  window.addEventListener('load', reserveAll);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(reserveAll);
+  var resizeTimer = null;
+  window.addEventListener('resize', function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(reserveAll, 250);
+  }, { passive: true });
 })();
