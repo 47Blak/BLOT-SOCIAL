@@ -3441,23 +3441,23 @@ const ARTICLES = [
 
 const BREAKING_NEWS = [
   {
-    "text": "Arsenal Eye Blockbuster Vinicius Junior Transfer from Real Madrid",
+    "text": "On My Way - Long John",
+    "link": "Https://audiomack.com/longjohnbars/song/on-my-way"
+  },
+  {
+    "text": "Sporting CP and Manchester United Play Out 2-2 Champions League Draw",
     "link": ""
   },
   {
-    "text": "BNXN and Asake Join Forces for Euphoric New Afrobeats Single ‘Eja Meja’",
+    "text": "Grand Theft Auto Six Trends as Players enjoy it's immersive graphics ",
     "link": ""
   },
   {
-    "text": "Court of Appeal Nullifies Order Deregistering ADC and Four Other Opposition Parties",
+    "text": "Chelsea are not planning to make a knee-jerk decision on Xabi Alonso",
     "link": ""
   },
   {
-    "text": "Eddie Howe Steps Down as Newcastle United Head Coach with Immediate Effect",
-    "link": ""
-  },
-  {
-    "text": "OFFICIAL: Roberto Mancini has been appointed as new Italy head coach, the Federation has confirmed.",
+    "text": "Manchester United Sack Michael Carrick and Appoint Mauricio Pochettino from USMNT",
     "link": ""
   }
 ];
