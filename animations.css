@@ -1195,3 +1195,113 @@ html.bs-theme-switching *::before,
 html.bs-theme-switching *::after {
   transition-property: background-color, color, border-color !important;
 }
+
+
+/* ==========================================================================
+   SKELETON SHIMMER — appended only; nothing above was edited or removed.
+   Grey placeholder shapes with a light sweep, shown in two places:
+     1. behind any card / hero / article image that is still loading
+     2. in the (reserved) space of any text that hasn't typed in yet
+   Both shimmer with `transform` (runs on the GPU, no repaint per frame),
+   adapt to dark mode, and sit still if the device asks to reduce motion.
+   To switch either one off, delete its block below.
+   ========================================================================== */
+:root {
+  --bs-sk-base: rgba(0, 0, 0, 0.075);
+  --bs-sk-hl: rgba(255, 255, 255, 0.65);
+  --bs-sk-pitch: 1.65em; /* one text line; replaced by the real line height below where supported */
+}
+@supports (height: 1lh) {
+  :root { --bs-sk-pitch: 1lh; }
+}
+html[data-theme="dark"] {
+  --bs-sk-base: rgba(255, 255, 255, 0.09);
+  --bs-sk-hl: rgba(255, 255, 255, 0.16);
+}
+@keyframes bs-sk-sweep-img {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(167%); }
+}
+@keyframes bs-sk-sweep-text {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(200%); }
+}
+
+/* --- 1. Image skeleton (class added/removed by the script at the end of
+   animations.js: on while the image loads, off the moment it appears) --- */
+.card-media.bs-skeleton,
+.hero-media.bs-skeleton,
+.article-image-wrap.bs-skeleton {
+  position: relative;
+  background-color: var(--bs-sk-base);
+}
+.card-media.bs-skeleton { min-height: 72px; }
+.article-image-wrap.bs-skeleton { aspect-ratio: 16 / 9; } /* holds the space until the real size is known */
+.card-media.bs-skeleton::before,
+.hero-media.bs-skeleton::before,
+.article-image-wrap.bs-skeleton::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 60%;
+  background: linear-gradient(90deg, transparent, var(--bs-sk-hl), transparent);
+  animation: bs-sk-sweep-img 1.4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* --- 2. Text skeleton: the typewriter blanks each card subheading and
+   article paragraph until it scrolls into view. While one is still blank
+   (:empty) it shows grey text-line bars with a sweep across them. It
+   disappears the moment the first letter is typed. ---------------------- */
+[data-tw-original]:empty {
+  position: relative;
+  overflow: hidden;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(var(--bs-sk-pitch) * 0.19),
+    var(--bs-sk-base) calc(var(--bs-sk-pitch) * 0.19),
+    var(--bs-sk-base) calc(var(--bs-sk-pitch) * 0.81),
+    transparent calc(var(--bs-sk-pitch) * 0.81),
+    transparent var(--bs-sk-pitch)
+  );
+}
+[data-tw-original]:empty::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 50%;
+  background: linear-gradient(90deg, transparent, var(--bs-sk-hl), transparent);
+  -webkit-mask-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(var(--bs-sk-pitch) * 0.19),
+    #000 calc(var(--bs-sk-pitch) * 0.19),
+    #000 calc(var(--bs-sk-pitch) * 0.81),
+    transparent calc(var(--bs-sk-pitch) * 0.81),
+    transparent var(--bs-sk-pitch)
+  );
+  mask-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(var(--bs-sk-pitch) * 0.19),
+    #000 calc(var(--bs-sk-pitch) * 0.19),
+    #000 calc(var(--bs-sk-pitch) * 0.81),
+    transparent calc(var(--bs-sk-pitch) * 0.81),
+    transparent var(--bs-sk-pitch)
+  );
+  animation: bs-sk-sweep-text 1.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bs-skeleton::before,
+  [data-tw-original]:empty::before {
+    animation: none;
+    display: none;
+  }
+}

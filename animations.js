@@ -1168,3 +1168,58 @@
     resizeTimer = setTimeout(reserveAll, 250);
   }, { passive: true });
 })();
+
+
+/* ==========================================================================
+   SKELETON SHIMMER (image part) — appended only; see the matching block at
+   the end of animations.css. Marks an image's frame with `bs-skeleton`
+   while the image is still loading and clears it the moment it loads (or
+   fails), so the grey shimmer never sits behind a finished image.
+   ========================================================================== */
+(function () {
+  'use strict';
+  var IMG_SELECTOR = '.card-media img, .hero-media img, .article-image-wrap img';
+  var FRAME_SELECTOR = '.card-media, .hero-media, .article-image-wrap';
+  var CONTAINER_IDS = ['hero-article', 'also-morning', 'across-desk', 'in-brief', 'category-list', 'article-root'];
+
+  function skeletonize(img) {
+    if (img.__bsSk) return;
+    var frame = img.parentElement;
+    if (!frame || !frame.matches || !frame.matches(FRAME_SELECTOR)) return;
+    img.__bsSk = true;
+    if (img.complete) return; // already loaded (or already failed): nothing to wait for
+    frame.classList.add('bs-skeleton');
+    function done() {
+      frame.classList.remove('bs-skeleton');
+      img.removeEventListener('load', done);
+      img.removeEventListener('error', done);
+    }
+    img.addEventListener('load', done);
+    img.addEventListener('error', done);
+  }
+
+  function scan(scope) {
+    var imgs = (scope || document).querySelectorAll(IMG_SELECTOR);
+    for (var i = 0; i < imgs.length; i++) skeletonize(imgs[i]);
+  }
+
+  // Cards/hero/article are rendered by your scripts after load and again on
+  // "Older Posts" / "Load More", so watch just those containers (direct
+  // children only, so the typewriter's text updates never trigger this).
+  function watchContainers() {
+    if (!('MutationObserver' in window)) return;
+    for (var i = 0; i < CONTAINER_IDS.length; i++) {
+      var el = document.getElementById(CONTAINER_IDS[i]);
+      if (!el) continue;
+      (function (container) {
+        new MutationObserver(function () { scan(container); }).observe(container, { childList: true });
+      })(el);
+    }
+  }
+
+  scan(document);
+  watchContainers();
+  document.addEventListener('DOMContentLoaded', function () { scan(document); watchContainers(); });
+  window.addEventListener('load', function () { scan(document); });
+  setTimeout(function () { scan(document); }, 400);
+})();
